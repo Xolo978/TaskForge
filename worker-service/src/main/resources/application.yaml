@@ -15,3 +15,9 @@ spring:
       maximum-pool-size: 5
       minimum-idle: 1
       connection-timeout: 3000
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      connect-timeout: 3s
+      timeout: 3s
